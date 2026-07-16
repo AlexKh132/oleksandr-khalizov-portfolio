@@ -9,7 +9,7 @@ const About = () => {
   const { about } = t;
 
   return (
-    <section className="mx-auto mt-20 max-w-6xl px-6 md:px-8">
+    <section className="mx-auto mt-12 max-w-6xl px-6 md:mt-14 md:px-8">
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}

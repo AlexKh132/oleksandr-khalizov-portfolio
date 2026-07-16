@@ -15,7 +15,7 @@ const HomePage = ({ language = 'en' }: { language?: LanguageCode }) => {
       <main className="bg-black">
         <Nav />
         <div className="h-[73px]" aria-hidden="true" />
-        <div className="min-h-screen">
+        <div>
           <Hero />
           <FloatingStats />
         </div>
